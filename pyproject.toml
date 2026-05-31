@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "crawlpilot-cli"
+version = "1.0.0"
+description = "Lightweight Terminal Adaptive Intelligent Web Crawling Engine"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "LobsterDev"}]
+keywords = ["crawler", "scraper", "web-crawling", "cli", "data-extraction"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP",
+    "Environment :: Console",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+crawlpilot = "crawlpilot.cli:main"
+
+[tool.setuptools]
+packages = ["crawlpilot", "crawlpilot.fetcher", "crawlpilot.parser", "crawlpilot.extractor", "crawlpilot.exporter", "crawlpilot.scheduler", "crawlpilot.tui", "crawlpilot.utils"]

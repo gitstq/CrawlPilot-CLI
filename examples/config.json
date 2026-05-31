@@ -1,0 +1,20 @@
+{
+    "max_urls": 50,
+    "max_depth": 2,
+    "same_domain": true,
+    "timeout": 30,
+    "max_retries": 3,
+    "requests_per_second": 2.0,
+    "anti_detect": true,
+    "output_dir": "./crawl_output",
+    "output_format": "json",
+    "theme": "dark",
+    "log_level": "INFO",
+    "extract_tables": true,
+    "extract_articles": true,
+    "extract_lists": true,
+    "extract_links": true,
+    "extract_images": true,
+    "extract_emails": false,
+    "extract_phones": false
+}
